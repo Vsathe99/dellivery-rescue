@@ -1,5 +1,9 @@
 # Dellivery · AI delivery rescue
 
+**[Start the live demo](https://dellivery-rescue-hh0z.onrender.com/)** · [Operations dashboard](https://dellivery-rescue-hh0z.onrender.com/ops) · [Practice chat](https://dellivery-rescue-hh0z.onrender.com/demo)
+
+No login is needed. The free server can take about a minute to wake up. For automated judging, use `https://dellivery-rescue-hh0z.onrender.com` as the base URL. The pilot database is scheduled to expire on 24 January 2027.
+
 Customers can resolve a missed cash-on-delivery shipment in English, Hindi, Hinglish or Tamil. The AI assistant reads the failed attempt, collects a correction, asks for confirmation and verifies the result in the hackathon TMS. Operations can review the timeline and analyze return reasons. Use synthetic information only.
 
 **[Deploy on Render](docs/render.md)** · [Judge walkthrough](docs/live-inbox.md) · [Discovery](docs/discovery.md) · [Safety results](docs/safety-validation.md)
