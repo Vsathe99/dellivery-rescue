@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dellivery · Delivery rescue</title>
+    <link rel="icon" href="/icon.svg" />
+    <link rel="stylesheet" href="/start.css" />
+    <script src="/start.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <strong
+        ><img src="/icon.svg" alt="" width="34" height="34" />Dellivery</strong
+      >
+      <a href="/ops">Operations <span aria-hidden="true">↗</span></a>
+    </header>
+    <main>
+      <section>
+        <div class="intro">
+          <div class="tag">Interactive demo</div>
+          <h1>
+            Give a missed delivery<br />
+            a second chance.
+          </h1>
+          <p>
+            Try the AI assistant as a customer, then follow your shipment
+            through the transport system.
+          </p>
+          <div class="actions">
+            <button type="button" id="start">
+              Start sandbox chat <span aria-hidden="true">→</span>
+            </button>
+            <a id="resume" href="/demo">Practice chat</a>
+          </div>
+          <div id="notice" role="status">
+            Synthetic orders only. Please use fictional details.
+          </div>
+        </div>
+        <svg viewBox="0 0 430 330" class="art" aria-hidden="true">
+          <defs>
+            <linearGradient id="van" x1="0" y1="0" x2="0.9" y2="1">
+              <stop stop-color="#19b787" />
+              <stop offset="1" stop-color="#017464" />
+            </linearGradient>
+            <linearGradient id="sky" x2="0" y2="1">
+              <stop stop-color="#bcebd9" />
+              <stop offset="1" stop-color="#ecf7ed" />
+            </linearGradient>
+          </defs>
+          <circle cx="221" cy="173" r="150" fill="url(#sky)" />
+          <circle cx="265" cy="95" r="37" fill="#ffcf70" />
+          <path
+            d="M46 131q-6-15 12-15 13-28 33-6 20-4 23 21M178 81q-4-12 11-13 15-27 35-1 14-2 18 14"
+            fill="#fff"
+          />
+          <path
+            d="M47 254V171h38v-27h35v88h147v-62h18v-37h42v63h23v-37h33v95"
+            fill="#a5d9c6"
+          />
+          <path
+            d="M292 145h25m-25 12h25m39 14h19m-19 13h19M92 155h20m-20 11h20"
+            stroke="#d2eee3"
+            stroke-width="5"
+            stroke-dasharray="5 4"
+          />
+          <path
+            d="M35 255h360"
+            stroke="#6eb59e"
+            stroke-width="4"
+            stroke-linecap="round"
+          />
+          <path
+            d="M45 252q-24-49 7-28-1-57 24-10l3 38M356 253q-15-48 10-35 11-72 24-6 27-11 3 41"
+            fill="#4da987"
+          />
+          <path
+            d="M122 138C111 95 159 86 192 116S309 157 340 95"
+            fill="none"
+            stroke="#117f67"
+            stroke-linecap="round"
+            stroke-width="3"
+            stroke-dasharray="4 9"
+          />
+          <path d="M340 104Q276 36 340 29Q404 36 340 104" fill="#ec7352" />
+          <circle cx="340" cy="57" r="12" fill="#fff6e9" />
+          <ellipse
+            cx="212"
+            cy="262"
+            rx="146"
+            ry="9"
+            fill="#2a7961"
+            opacity=".12"
+          />
+          <path
+            d="M82 231v-74q0-15 15-15h133q14 0 14 14v80H82"
+            fill="url(#van)"
+          />
+          <path
+            d="M244 236v-74h42q10 0 15 9l19 32 12 6q6 3 6 12v15"
+            fill="#ffc15f"
+          />
+          <path d="M257 174h28q4 0 7 5l13 23h-48z" fill="#254944" />
+          <path d="M269 174h12l16 28h-12z" fill="#44726b" />
+          <rect x="75" y="229" width="270" height="12" rx="5" fill="#183f3c" />
+          <path
+            d="M260 211h11M65 177h38m-49 15h29m-10 14h23"
+            stroke="#fff"
+            stroke-width="5"
+            stroke-linecap="round"
+          />
+          <path
+            d="m143 172 22-11 22 11v25l-22 11-22-11zm0 0 22 11 22-11m-22 11v25m-11-42 22 11v9"
+            fill="none"
+            stroke="white"
+            stroke-width="3"
+            stroke-linejoin="round"
+          />
+          <circle cx="128" cy="237" r="22" fill="#183f3c" />
+          <circle cx="128" cy="237" r="10" fill="#d2eee3" />
+          <circle cx="293" cy="237" r="22" fill="#183f3c" />
+          <circle cx="293" cy="237" r="10" fill="#d2eee3" />
+        </svg>
+      </section>
+      <ol>
+        <li>
+          <b>01</b>
+          <h2>Open a shipment</h2>
+          <p>Start a chat about a failed delivery from the live TMS sandbox.</p>
+        </li>
+        <li>
+          <b>02</b>
+          <h2>Choose a new time</h2>
+          <p>
+            Try “Tomorrow evening” or “कल शाम”. Check the proposed date and
+            confirm.
+          </p>
+        </li>
+        <li>
+          <b>03</b>
+          <h2>Verify the result</h2>
+          <p>
+            Open <strong>Operations</strong> in the chat to see the recorded
+            outcome. On mobile, tap <strong>Timeline</strong>.
+          </p>
+        </li>
+      </ol>
+      <footer>
+        <span>English · हिन्दी · Hinglish · தமிழ்</span
+        ><a href="/demo">Try a private simulation without the TMS →</a>
+      </footer>
+    </main>
+  </body>
+</html>

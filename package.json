@@ -1,0 +1,26 @@
+{
+  "name": "dellivery-ai-support",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.13.0"
+  },
+  "scripts": {
+    "build": "node bundle.mjs",
+    "start": "node --env-file-if-exists=.env local.mjs",
+    "start:container": "node server/index.mjs",
+    "test:postgres": "docker compose run --build --rm verify",
+    "test": "node tests/accept.mjs && node --test tests/*.test.ts && node tests/worker-gemini.mjs && node tests/worker-recovery.mjs && node tests/worker-pilot.mjs",
+    "check:gemini": "node --env-file-if-exists=.env scripts/check-gemini.mjs",
+    "evaluate": "node scripts/evaluate.ts",
+    "validate": "node scripts/validate-artifact.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "typescript": "5.9.3"
+  },
+  "dependencies": {
+    "pg": "8.23.1"
+  }
+}

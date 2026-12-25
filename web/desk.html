@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Dellivery · Operations</title>
+    <link rel="icon" href="/icon.svg" />
+    <link rel="stylesheet" href="/desk.css" />
+    <script type="module" src="/desk.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <img src="/icon.svg" alt="" />Dellivery<span>Operations</span>
+      </div>
+      <nav>
+        <button id="inbox" aria-pressed="true" data-icon="tray">
+          Live inbox</button
+        ><button id="insights" aria-pressed="false" data-icon="bars">
+          Return insights
+        </button>
+      </nav>
+      <div class="push"></div>
+      <span id="live">Connecting</span
+      ><a
+        class="btn"
+        href="/demo"
+        target="_blank"
+        rel="noopener"
+        data-icon="external"
+        >Web chat</a
+      >
+    </header>
+    <main>
+      <div id="inbox-page">
+        <div class="feedbar">
+          <div class="sources" aria-label="Inbox source">
+            <button id="sandboxSource" aria-pressed="true">TMS sandbox</button>
+            <button id="webSource" aria-pressed="false">Web demo</button>
+          </div>
+          <span id="feedState" role="status">Connecting to the NDR feed…</span>
+          <div class="push"></div>
+          <button class="btn" id="createNdr">+ New sandbox NDR</button>
+        </div>
+        <div id="metrics" class="metrics"></div>
+        <div id="desk">
+          <section class="queue">
+            <div class="title">
+              <h1>Conversations</h1>
+              <div id="total"></div>
+              <div class="push"></div>
+              <button
+                id="filters"
+                class="tool"
+                data-icon="sliders"
+                aria-label="Filter conversations"
+              ></button>
+            </div>
+            <div class="search">
+              <i data-icon="search"></i
+              ><input
+                type="search"
+                id="search"
+                placeholder="Search brand or AWB suffix"
+                aria-label="Search brand or masked AWB"
+              />
+            </div>
+            <div id="tabs">
+              <button data-tab="all" aria-pressed="true">All</button
+              ><button data-tab="open">Open</button
+              ><button data-tab="done">Resolved</button>
+            </div>
+            <div id="applied" hidden></div>
+            <div id="rows"></div>
+            <div id="connected"></div>
+          </section>
+          <section id="thread">
+            <div id="chathead"></div>
+            <div id="transcript"></div>
+            <div id="control"></div>
+          </section>
+          <section id="context">
+            <div id="summary"></div>
+            <div id="timelinehead">
+              <h2>Shipment timeline</h2>
+              <button class="link" id="technical">Full log</button>
+            </div>
+            <div id="events"></div>
+          </section>
+        </div>
+      </div>
+      <div id="analysis" hidden>
+        <div class="analysis-head">
+          <div>
+            <h1>Return insights</h1>
+            <p id="cohort"></p>
+          </div>
+          <div id="switch">
+            <button id="observed" aria-pressed="true">Live cases</button
+            ><button id="samples" aria-pressed="false">Pilot replay</button>
+          </div>
+        </div>
+        <div id="slicers"></div>
+        <div id="figures" class="metrics"></div>
+        <div id="charts"></div>
+        <div id="notes"></div>
+      </div>
+    </main>
+    <dialog id="dialog">
+      <form id="panel">
+        <div class="line">
+          <h2 id="modalTitle"></h2>
+          <div class="push"></div>
+          <button
+            type="button"
+            id="cancel"
+            data-icon="close"
+            aria-label="Close"
+          ></button>
+        </div>
+        <div id="fields"></div>
+        <div class="line" id="bottom">
+          <button type="button" class="btn" id="clear">Reset</button>
+          <div class="push"></div>
+          <button class="primary" id="apply">Apply</button>
+        </div>
+      </form>
+    </dialog>
+    <div role="status" id="toast" hidden></div>
+  </body>
+</html>

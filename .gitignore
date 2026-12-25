@@ -1,0 +1,16 @@
+dist/
+site.tar.gz
+node_modules/
+.env*
+!.env.example
+private-results/
+answers.json
+usage.json
+*.jsonl
+*.pem
+private-clock/
+*.log
+*.zip
+*.sqlite*
+coverage/
+**/.DS_Store
